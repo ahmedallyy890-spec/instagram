@@ -1,0 +1,74 @@
+body {
+    color: azure;
+    background-color: rgb(37, 37, 37);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.header {
+    transition: 0.6s ease;
+    padding: 7px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 1px black;
+}
+.header:hover {
+    box-shadow: 0px 4px 8px rgba(33, 0, 78, 0.531);
+    transform: scale(1.0040);
+}
+.title1 {
+    transition: 0.6s ease;
+    text-align: center;
+    color: rgb(125, 4, 254);
+    text-shadow: 0px 2px 4px rgba(179, 0, 255, 0.606);
+}
+.title1:hover {
+    color: rgb(191, 63, 255);
+    text-shadow: 0px 2px 4px rgba(134, 59, 254, 0.58);
+}
+.title2 {
+    text-align: center;
+    color: rgb(178, 76, 250);
+    text-shadow: 0px 2px 4px rgba(37, 1, 89, 0.606);
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: 800;
+    transition: 0.6s ease;
+}
+nav a:hover {
+    margin: 5px;
+    color: rgb(148, 92, 254);
+}
+img, iframe{
+    transition: 0.6s ease;
+    width: 200px;
+    height: 200px;
+    border-radius: 8px;
+}
+video{
+    background-color: black;
+    border-radius: 8px;
+    transition: 0.6s ease;
+    width: 200px;
+    height: 200px;
+}
+img:hover, video:hover, iframe:hover {
+    transform: scale(1.020);
+    box-shadow: 0px 4px 8px rgba(73, 108, 1, 0.364);
+}
+@media (max-width: 550px) {
+    nav ul {
+        gap: 1px;
+        justify-content: none;
+    }
+    .header {
+        padding: 30px;
+    }
+    li {
+        font-size: 10px;
+    }
+}
